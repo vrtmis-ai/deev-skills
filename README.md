@@ -39,3 +39,22 @@ For a dry run, ask for a plan only. Before generating, review the reference file
 > از این عطر یک عکس تبلیغاتی برای فروشگاه می‌خوام. نوشته‌های بطری رو حفظ کن. فعلاً فقط طرح و هزینه رو بگو.
 
 برای کنترل هزینه، سقف بودجه را مشخص کنید و قبل از ساخت، قیمت کل را بررسی کنید.
+
+## Adding a guide
+
+Place a guide in `skills/deev-<name>/SKILL.md`. Use a lowercase folder name and the same value for `name`. Put a one-line description in the header and the instructions below it.
+
+```markdown
+---
+name: deev-cafe
+description: Plan a cafe menu photograph from a supplied dish reference.
+---
+
+# Cafe menu photography
+
+Preserve the serving size and ingredients. Ask for a price before generating.
+```
+
+For automatic matching, include a sibling [route.json](skills/deev-marketplace-cards/route.json). Set `terms` to distinctive phrases a person might use, `kind` to image, video or audio, and `direction` to a short instruction suitable for a media model. Use literal phrases. Avoid generic terms that could capture unrelated requests.
+
+Publish the guide and its matching rule together on `main`. Compatible DEEV connections read the published guides. Independently installed agent plugins follow their own update process. Keep customer data, credentials and private files out of this repository.
