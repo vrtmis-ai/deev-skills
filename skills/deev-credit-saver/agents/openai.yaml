@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEEV Credit Saver"
+  short_description: "Compare live costs and protect the final delivery budget."
+  default_prompt: "Use $deev-credit-saver to work from my brief and show the DEEV quote before spending coins."

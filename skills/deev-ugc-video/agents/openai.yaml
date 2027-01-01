@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEEV UGC Video"
+  short_description: "Plan creator videos with timed speech and product continuity."
+  default_prompt: "Use $deev-ugc-video to work from my brief and show the DEEV quote before spending coins."

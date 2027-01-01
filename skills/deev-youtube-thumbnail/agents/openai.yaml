@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEEV YouTube Thumbnail"
+  short_description: "Create readable covers and test one visual variable."
+  default_prompt: "Use $deev-youtube-thumbnail to work from my brief and show the DEEV quote before spending coins."

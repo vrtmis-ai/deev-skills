@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEEV Marketplace Cards"
+  short_description: "Turn verified facts into a coherent retail gallery."
+  default_prompt: "Use $deev-marketplace-cards to work from my brief and show the DEEV quote before spending coins."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEEV Product Photoshoot"
+  short_description: "Plan product shots that preserve geometry and packaging."
+  default_prompt: "Use $deev-product-photoshoot to work from my brief and show the DEEV quote before spending coins."

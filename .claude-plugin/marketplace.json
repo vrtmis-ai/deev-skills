@@ -1,0 +1,16 @@
+{
+  "name": "deev",
+  "metadata": {
+    "description": "Creative workflows for DEEV."
+  },
+  "owner": {
+    "name": "DEEV"
+  },
+  "plugins": [
+    {
+      "name": "deev",
+      "source": "./",
+      "description": "Six guides for DEEV media generation and pricing."
+    }
+  ]
+}

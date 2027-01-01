@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEEV Generate"
+  short_description: "Select a compatible model and deliver checked media."
+  default_prompt: "Use $deev-generate to work from my brief and show the DEEV quote before spending coins."
